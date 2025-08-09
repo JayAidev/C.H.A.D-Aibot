@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — C.H.A.D.</title>
+<meta name="description" content="Privacy Policy for C.H.A.D. — Cognitive Humor Assimilation Droid.">
+<style>
+:root{
+  --cyan:#00F0FF;
+  --lilac:#D6BBFF;
+  --yellow:#FFF175;
+  --coral:#FF6B6B;
+  --bg:#121212;
+  --text:#EAEAEA;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;
+  background:radial-gradient(1200px 600px at 20% -10%, rgba(0,240,255,.08), transparent 60%),
+             radial-gradient(800px 500px at 110% 10%, rgba(214,187,255,.08), transparent 60%),
+             var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+.header{display:flex;align-items:center;gap:14px;padding:24px 20px;border-bottom:1px solid rgba(255,255,255,.08);background:linear-gradient(180deg, rgba(255,255,255,.02), transparent)}
+.logo{width:48px;height:48px;border-radius:12px;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;box-shadow:0 0 24px rgba(0,240,255,.2), inset 0 0 10px rgba(0,240,255,.2);color:var(--cyan);font-weight:900}
+h1,h2,h3{line-height:1.2;margin:18px 0 8px}
+h1{font-size:2rem}
+main{max-width:900px;margin:0 auto;padding:28px 20px}
+.card{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:20px;margin:16px 0;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+a{color:var(--cyan);text-decoration:none}
+a:hover{text-decoration:underline}
+.small{color:#bfc7cf;font-size:.9rem}
+.footer{padding:24px 20px;color:#aab; border-top:1px solid rgba(255,255,255,.08)}
+.tag{display:inline-block;padding:2px 8px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:rgba(0,240,255,.08);color:var(--cyan);font-size:.8rem;margin-left:6px}
+kbd{background:#222;border:1px solid #444;border-bottom-width:2px;border-radius:6px;padding:1px 6px;font-size:.9em}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid rgba(255,255,255,.1);padding:10px;text-align:left}
+th{background:rgba(255,255,255,.05)}
+</style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">🔒</div>
+    <div>
+      <h1>Privacy Policy</h1>
+      <div class="small">Effective date: 2025-08-09</div>
+    </div>
+  </header>
+  <main>
+    <div class="card">
+      <p><strong>C.H.A.D. — Cognitive Humor Assimilation Droid</strong> (“we,” “our,” or “us”) respects your privacy. This policy explains what we collect, how we use it, and your choices.</p>
+    </div>
+    <div class="card">
+      <h2>Information We Collect</h2>
+      <ul>
+        <li><strong>Voluntary Information:</strong> Name, email, or other info you submit (e.g., contact forms).</li>
+        <li><strong>Usage Data:</strong> Non‑identifiable analytics such as device, browser, pages viewed, and timestamps.</li>
+        <li><strong>Cookies:</strong> Session and preference cookies to keep the site functional and improve experience.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>OAuth &amp; Google User Data</h2>
+      <p>When you connect a Google account, we may request the following scopes depending on the feature you enable:</p>
+      <table>
+        <tr><th>Scope</th><th>Purpose</th></tr>
+        <tr><td><code>openid</code>, <code>email</code>, <code>profile</code></td><td>Authenticate your identity and display basic account information.</td></tr>
+        <tr><td><code>youtube.readonly</code> (optional)</td><td>Read channel analytics to show stats in your dashboard.</td></tr>
+        <tr><td><code>youtube.upload</code> (optional)</td><td>Upload videos from within the app if you explicitly enable uploads.</td></tr>
+        <tr><td><code>https://www.googleapis.com/auth/spreadsheets</code> (optional)</td><td>Read/edit Google Sheets as part of automations (e.g., with n8n).</td></tr>
+        <tr><td><code>https://www.googleapis.com/auth/drive.file</code> (optional)</td><td>Create/manage files that the integration itself creates.</td></tr>
+      </table>
+      <ul>
+        <li><strong>Consent:</strong> The exact scopes are shown on the Google consent screen. No scopes are granted without your approval.</li>
+        <li><strong>Tokens:</strong> Access tokens are stored securely and expire automatically. Refresh tokens are requested only if you choose a persistent connection.</li>
+        <li><strong>Use Limitation:</strong> We use Google data only for the features you enable and do not sell or share it for advertising.</li>
+        <li><strong>Revocation:</strong> You can revoke our access anytime at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, or email us to disconnect on our side.</li>
+        <li><strong>Deletion:</strong> Email <a href="mailto:youremail@example.com">youremail@example.com</a> to request deletion of stored data and token revocation.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>n8n Integration</h2>
+      <p>If you connect Google via <strong>n8n</strong>, OAuth tokens are stored in your n8n instance. You can revoke the connection from n8n at any time, and you can also revoke access from your Google account permissions page. Data written to Google Sheets is limited to the workflows you configure.</p>
+    </div>
+    <div class="card">
+      <h2>Data Retention &amp; Security</h2>
+      <p>We keep data only as long as necessary for the purposes above and apply reasonable safeguards (encryption in transit, restricted access, least‑privilege keys).</p>
+    </div>
+    <div class="card">
+      <h2>Your Choices</h2>
+      <ul>
+        <li>Opt out of non‑essential cookies via your browser settings.</li>
+        <li>Request access, correction, or deletion by emailing <a href="mailto:youremail@example.com">youremail@example.com</a>.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>Changes</h2>
+      <p>We may update this policy from time to time. Material changes will be noted at the top of this page.</p>
+    </div>
+    <div class="card">
+      <h2>Contact</h2>
+      <p>Questions? Contact <a href="mailto:youremail@example.com">youremail@example.com</a>.</p>
+    </div>
+  </main>
+  <footer class="footer">© 2025 C.H.A.D. — Trying to Human</footer>
+</body>
+</html>
